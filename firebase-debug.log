@@ -1,0 +1,140 @@
+[debug] [2025-12-04T17:57:00.743Z] ----------------------------------------------------------------------
+[debug] [2025-12-04T17:57:00.746Z] Command:       /Users/Education/.nvm/versions/node/v24.11.1/bin/node /Users/Education/.nvm/versions/node/v24.11.1/bin/firebase init
+[debug] [2025-12-04T17:57:00.746Z] CLI Version:   14.27.0
+[debug] [2025-12-04T17:57:00.746Z] Platform:      darwin
+[debug] [2025-12-04T17:57:00.746Z] Node Version:  v24.11.1
+[debug] [2025-12-04T17:57:00.747Z] Time:          Thu Dec 04 2025 12:57:00 GMT-0500 (Eastern Standard Time)
+[debug] [2025-12-04T17:57:00.747Z] ----------------------------------------------------------------------
+[debug] 
+[info] 
+     ######## #### ########  ######## ########     ###     ######  ########
+     ##        ##  ##     ## ##       ##     ##  ##   ##  ##       ##
+     ######    ##  ########  ######   ########  #########  ######  ######
+     ##        ##  ##    ##  ##       ##     ## ##     ##       ## ##
+     ##       #### ##     ## ######## ########  ##     ##  ######  ########
+
+You're about to initialize a Firebase project in this directory:
+
+  /Users/Education/wedding-vault
+
+[info] 
+=== Project Setup
+[info] 
+[info] First, let's associate this project directory with a Firebase project.
+[info] You can create multiple project aliases by running firebase use --add, 
+[info] 
+[debug] [2025-12-04T17:57:07.023Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-12-04T17:57:07.023Z] > authorizing via signed-in user (john@cephasinstitute.com)
+[debug] [2025-12-04T17:57:07.024Z] Checked if tokens are valid: true, expires at: 1764874370578
+[debug] [2025-12-04T17:57:07.024Z] Checked if tokens are valid: true, expires at: 1764874370578
+[debug] [2025-12-04T17:57:07.026Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects/weddingvault-6b4ec [none]
+[debug] [2025-12-04T17:57:07.417Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects/weddingvault-6b4ec 200
+[debug] [2025-12-04T17:57:07.417Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects/weddingvault-6b4ec {"projectId":"weddingvault-6b4ec","projectNumber":"829680475008","displayName":"WeddingVault","name":"projects/weddingvault-6b4ec","resources":{"hostingSite":"weddingvault-6b4ec"},"state":"ACTIVE","etag":"1_2fc3b4e9-4236-4f1c-8c51-509eef941ab1"}
+[info] i  Using project weddingvault-6b4ec (WeddingVault) . 
+[info] 
+=== Firestore Setup
+[info] i  firestore: ensuring required API firestore.googleapis.com is enabled... 
+[debug] [2025-12-04T17:57:07.446Z] Checked if tokens are valid: true, expires at: 1764874370578
+[debug] [2025-12-04T17:57:07.446Z] Checked if tokens are valid: true, expires at: 1764874370578
+[debug] [2025-12-04T17:57:07.446Z] >>> [apiv2][query] GET https://firestore.googleapis.com/v1/projects/weddingvault-6b4ec/databases [none]
+[debug] [2025-12-04T17:57:08.002Z] <<< [apiv2][status] GET https://firestore.googleapis.com/v1/projects/weddingvault-6b4ec/databases 200
+[debug] [2025-12-04T17:57:08.003Z] <<< [apiv2][body] GET https://firestore.googleapis.com/v1/projects/weddingvault-6b4ec/databases {"databases":[{"name":"projects/weddingvault-6b4ec/databases/(default)","uid":"76d4f3c3-c247-4167-8b33-8e673e65702e","createTime":"2025-12-03T20:24:18.340112Z","updateTime":"2025-12-03T20:24:18.340112Z","locationId":"nam5","type":"FIRESTORE_NATIVE","concurrencyMode":"PESSIMISTIC","versionRetentionPeriod":"3600s","earliestVersionTime":"2025-12-04T16:57:07.990126Z","appEngineIntegrationMode":"DISABLED","keyPrefix":"s","pointInTimeRecoveryEnablement":"POINT_IN_TIME_RECOVERY_DISABLED","deleteProtectionState":"DELETE_PROTECTION_DISABLED","databaseEdition":"STANDARD","freeTier":true,"realtimeUpdatesMode":"REALTIME_UPDATES_MODE_ENABLED","etag":"IP7/vPXApJEDMK7jr9rApJED"}]}
+[info] 
+[info] Firestore Security Rules allow you to define how and when to allow
+[info] requests. You can keep these rules in your project directory
+[info] and publish them with firebase deploy.
+[info] 
+[debug] [2025-12-04T17:57:10.739Z] Checked if tokens are valid: true, expires at: 1764874370578
+[debug] [2025-12-04T17:57:10.739Z] Checked if tokens are valid: true, expires at: 1764874370578
+[debug] [2025-12-04T17:57:10.740Z] >>> [apiv2][query] GET https://firebaserules.googleapis.com/v1/projects/weddingvault-6b4ec/releases pageSize=10&pageToken=
+[debug] [2025-12-04T17:57:11.018Z] <<< [apiv2][status] GET https://firebaserules.googleapis.com/v1/projects/weddingvault-6b4ec/releases 200
+[debug] [2025-12-04T17:57:11.019Z] <<< [apiv2][body] GET https://firebaserules.googleapis.com/v1/projects/weddingvault-6b4ec/releases {"releases":[{"name":"projects/weddingvault-6b4ec/releases/cloud.firestore","rulesetName":"projects/weddingvault-6b4ec/rulesets/026a1be8-1f7e-45ac-aa1b-fa14ad4a58a6","createTime":"2025-12-03T20:24:19.883073Z","updateTime":"2025-12-03T20:24:19.883073Z"},{"name":"projects/weddingvault-6b4ec/releases/firebase.storage/weddingvault-6b4ec.firebasestorage.app","rulesetName":"projects/weddingvault-6b4ec/rulesets/d1351895-b70a-4158-b15b-612a25ed1fd9","createTime":"2025-12-03T20:23:10.804429Z","updateTime":"2025-12-03T20:23:10.804429Z"}]}
+[debug] [2025-12-04T17:57:11.041Z] Checked if tokens are valid: true, expires at: 1764874370578
+[debug] [2025-12-04T17:57:11.041Z] Checked if tokens are valid: true, expires at: 1764874370578
+[debug] [2025-12-04T17:57:11.041Z] >>> [apiv2][query] GET https://firebaserules.googleapis.com/v1/projects/weddingvault-6b4ec/rulesets/026a1be8-1f7e-45ac-aa1b-fa14ad4a58a6 [none]
+[debug] [2025-12-04T17:57:11.240Z] <<< [apiv2][status] GET https://firebaserules.googleapis.com/v1/projects/weddingvault-6b4ec/rulesets/026a1be8-1f7e-45ac-aa1b-fa14ad4a58a6 200
+[debug] [2025-12-04T17:57:11.240Z] <<< [apiv2][body] GET https://firebaserules.googleapis.com/v1/projects/weddingvault-6b4ec/rulesets/026a1be8-1f7e-45ac-aa1b-fa14ad4a58a6 [omitted]
+[info] i  Downloaded the existing Firestore Security Rules from the Firebase console 
+[info] 
+[info] Firestore indexes allow you to perform complex queries while
+[info] maintaining performance that scales with the size of the result
+[info] set. You can keep index definitions in your project directory
+[info] and publish them with firebase deploy.
+[info] 
+[debug] [2025-12-04T17:57:11.511Z] Checked if tokens are valid: true, expires at: 1764874370578
+[debug] [2025-12-04T17:57:11.511Z] Checked if tokens are valid: true, expires at: 1764874370578
+[debug] [2025-12-04T17:57:11.511Z] Checked if tokens are valid: true, expires at: 1764874370578
+[debug] [2025-12-04T17:57:11.511Z] Checked if tokens are valid: true, expires at: 1764874370578
+[debug] [2025-12-04T17:57:11.512Z] >>> [apiv2][query] GET https://firestore.googleapis.com/v1/projects/weddingvault-6b4ec/databases/(default)/collectionGroups/-/indexes [none]
+[debug] [2025-12-04T17:57:11.512Z] >>> [apiv2][query] GET https://firestore.googleapis.com/v1/projects/weddingvault-6b4ec/databases/(default)/collectionGroups/-/fields?filter=indexConfig.usesAncestorConfig=false OR ttlConfig:* [none]
+[debug] [2025-12-04T17:57:11.847Z] <<< [apiv2][status] GET https://firestore.googleapis.com/v1/projects/weddingvault-6b4ec/databases/(default)/collectionGroups/-/indexes 200
+[debug] [2025-12-04T17:57:11.847Z] <<< [apiv2][body] GET https://firestore.googleapis.com/v1/projects/weddingvault-6b4ec/databases/(default)/collectionGroups/-/indexes {}
+[debug] [2025-12-04T17:57:11.895Z] <<< [apiv2][status] GET https://firestore.googleapis.com/v1/projects/weddingvault-6b4ec/databases/(default)/collectionGroups/-/fields?filter=indexConfig.usesAncestorConfig=false OR ttlConfig:* 200
+[debug] [2025-12-04T17:57:11.896Z] <<< [apiv2][body] GET https://firestore.googleapis.com/v1/projects/weddingvault-6b4ec/databases/(default)/collectionGroups/-/fields?filter=indexConfig.usesAncestorConfig=false OR ttlConfig:* {"fields":[{"name":"projects/weddingvault-6b4ec/databases/(default)/collectionGroups/__default__/fields/*","indexConfig":{"indexes":[{"queryScope":"COLLECTION","fields":[{"fieldPath":"*","order":"ASCENDING"}],"state":"READY"},{"queryScope":"COLLECTION","fields":[{"fieldPath":"*","order":"DESCENDING"}],"state":"READY"},{"queryScope":"COLLECTION","fields":[{"fieldPath":"*","arrayConfig":"CONTAINS"}],"state":"READY"}]}}]}
+[info] i  Downloaded the existing Firestore indexes from the Firebase console 
+[info] ✔  Wrote y 
+[info] ✔  Wrote y 
+[info] 
+=== Functions Setup
+[debug] [2025-12-04T17:57:11.901Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-12-04T17:57:11.902Z] > authorizing via signed-in user (john@cephasinstitute.com)
+[debug] [2025-12-04T17:57:11.902Z] [iam] checking project weddingvault-6b4ec for permissions ["firebase.projects.get"]
+[debug] [2025-12-04T17:57:11.902Z] Checked if tokens are valid: true, expires at: 1764874370578
+[debug] [2025-12-04T17:57:11.903Z] Checked if tokens are valid: true, expires at: 1764874370578
+[debug] [2025-12-04T17:57:11.903Z] >>> [apiv2][query] POST https://cloudresourcemanager.googleapis.com/v1/projects/weddingvault-6b4ec:testIamPermissions [none]
+[debug] [2025-12-04T17:57:11.903Z] >>> [apiv2][(partial)header] POST https://cloudresourcemanager.googleapis.com/v1/projects/weddingvault-6b4ec:testIamPermissions x-goog-quota-user=projects/weddingvault-6b4ec
+[debug] [2025-12-04T17:57:11.903Z] >>> [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/weddingvault-6b4ec:testIamPermissions {"permissions":["firebase.projects.get"]}
+[debug] [2025-12-04T17:57:12.108Z] <<< [apiv2][status] POST https://cloudresourcemanager.googleapis.com/v1/projects/weddingvault-6b4ec:testIamPermissions 200
+[debug] [2025-12-04T17:57:12.108Z] <<< [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/weddingvault-6b4ec:testIamPermissions {"permissions":["firebase.projects.get"]}
+[info] Let's create a new codebase for your functions.
+[info] A directory corresponding to the codebase will be created in your project
+[info] with sample code pre-configured.
+
+[info] See https://firebase.google.com/docs/functions/organize-functions for
+[info] more information on organizing your functions using codebases.
+
+[info] Functions can be deployed with firebase deploy.
+
+[info] i  functions/package.json is unchanged 
+[info] i  functions/.eslintrc.js is unchanged 
+[info] i  functions/tsconfig.dev.json is unchanged 
+[info] i  functions/tsconfig.json is unchanged 
+[info] i  functions/src/index.ts is unchanged 
+[info] i  functions/.gitignore is unchanged 
+[info] 
+=== App Hosting Setup
+[debug] [2025-12-04T17:57:18.974Z] Checked if tokens are valid: true, expires at: 1764874370578
+[debug] [2025-12-04T17:57:18.974Z] Checked if tokens are valid: true, expires at: 1764874370578
+[debug] [2025-12-04T17:57:18.974Z] >>> [apiv2][query] GET https://cloudbilling.googleapis.com/v1/projects/weddingvault-6b4ec/billingInfo [none]
+[debug] [2025-12-04T17:57:19.431Z] <<< [apiv2][status] GET https://cloudbilling.googleapis.com/v1/projects/weddingvault-6b4ec/billingInfo 200
+[debug] [2025-12-04T17:57:19.432Z] <<< [apiv2][body] GET https://cloudbilling.googleapis.com/v1/projects/weddingvault-6b4ec/billingInfo {"name":"projects/weddingvault-6b4ec/billingInfo","projectId":"weddingvault-6b4ec","billingAccountName":"billingAccounts/019349-FE93ED-D75DBE","billingEnabled":true}
+[debug] [2025-12-04T17:57:19.434Z] Checked if tokens are valid: true, expires at: 1764874370578
+[debug] [2025-12-04T17:57:19.434Z] Checked if tokens are valid: true, expires at: 1764874370578
+[debug] [2025-12-04T17:57:19.434Z] >>> [apiv2][query] POST https://iam.googleapis.com/v1/projects/weddingvault-6b4ec/serviceAccounts/firebase-app-hosting-compute@weddingvault-6b4ec.iam.gserviceaccount.com:testIamPermissions [none]
+[debug] [2025-12-04T17:57:19.435Z] >>> [apiv2][(partial)header] POST https://iam.googleapis.com/v1/projects/weddingvault-6b4ec/serviceAccounts/firebase-app-hosting-compute@weddingvault-6b4ec.iam.gserviceaccount.com:testIamPermissions x-goog-quota-user=projects/weddingvault-6b4ec
+[debug] [2025-12-04T17:57:19.435Z] >>> [apiv2][body] POST https://iam.googleapis.com/v1/projects/weddingvault-6b4ec/serviceAccounts/firebase-app-hosting-compute@weddingvault-6b4ec.iam.gserviceaccount.com:testIamPermissions {"permissions":["iam.serviceAccounts.actAs"]}
+[debug] [2025-12-04T17:57:19.644Z] <<< [apiv2][status] POST https://iam.googleapis.com/v1/projects/weddingvault-6b4ec/serviceAccounts/firebase-app-hosting-compute@weddingvault-6b4ec.iam.gserviceaccount.com:testIamPermissions 200
+[debug] [2025-12-04T17:57:19.645Z] <<< [apiv2][body] POST https://iam.googleapis.com/v1/projects/weddingvault-6b4ec/serviceAccounts/firebase-app-hosting-compute@weddingvault-6b4ec.iam.gserviceaccount.com:testIamPermissions {"permissions":["iam.serviceAccounts.actAs"]}
+[debug] [2025-12-04T17:57:19.645Z] Checked if tokens are valid: true, expires at: 1764874370578
+[debug] [2025-12-04T17:57:19.646Z] Checked if tokens are valid: true, expires at: 1764874370578
+[debug] [2025-12-04T17:57:19.646Z] >>> [apiv2][query] POST https://iam.googleapis.com/v1/projects/weddingvault-6b4ec/serviceAccounts [none]
+[debug] [2025-12-04T17:57:19.646Z] >>> [apiv2][body] POST https://iam.googleapis.com/v1/projects/weddingvault-6b4ec/serviceAccounts {"accountId":"firebase-app-hosting-compute","serviceAccount":{"displayName":"Firebase App Hosting compute service account","description":"Default service account used to run builds and deploys for Firebase App Hosting"}}
+[debug] [2025-12-04T17:57:20.047Z] <<< [apiv2][status] POST https://iam.googleapis.com/v1/projects/weddingvault-6b4ec/serviceAccounts 409
+[debug] [2025-12-04T17:57:20.047Z] <<< [apiv2][body] POST https://iam.googleapis.com/v1/projects/weddingvault-6b4ec/serviceAccounts [omitted]
+[debug] [2025-12-04T17:57:20.049Z] Checked if tokens are valid: true, expires at: 1764874370578
+[debug] [2025-12-04T17:57:20.049Z] Checked if tokens are valid: true, expires at: 1764874370578
+[debug] [2025-12-04T17:57:20.049Z] >>> [apiv2][query] POST https://cloudresourcemanager.googleapis.com/v1/projects/weddingvault-6b4ec:getIamPolicy [none]
+[debug] [2025-12-04T17:57:20.339Z] <<< [apiv2][status] POST https://cloudresourcemanager.googleapis.com/v1/projects/weddingvault-6b4ec:getIamPolicy 200
+[debug] [2025-12-04T17:57:20.339Z] <<< [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/weddingvault-6b4ec:getIamPolicy {"version":1,"etag":"BwZFJAwPdyc=","bindings":[{"role":"roles/cloudbuild.builds.builder","members":["serviceAccount:829680475008@cloudbuild.gserviceaccount.com"]},{"role":"roles/cloudbuild.serviceAgent","members":["serviceAccount:service-829680475008@gcp-sa-cloudbuild.iam.gserviceaccount.com"]},{"role":"roles/cloudfunctions.serviceAgent","members":["serviceAccount:service-829680475008@gcf-admin-robot.iam.gserviceaccount.com"]},{"role":"roles/containerregistry.ServiceAgent","members":["serviceAccount:service-829680475008@containerregistry.iam.gserviceaccount.com"]},{"role":"roles/developerconnect.readTokenAccessor","members":["serviceAccount:firebase-app-hosting-compute@weddingvault-6b4ec.iam.gserviceaccount.com"]},{"role":"roles/firebase.managementServiceAgent","members":["serviceAccount:service-829680475008@gcp-sa-firebase.iam.gserviceaccount.com"]},{"role":"roles/firebase.sdkAdminServiceAgent","members":["serviceAccount:firebase-adminsdk-fbsvc@weddingvault-6b4ec.iam.gserviceaccount.com","serviceAccount:firebase-app-hosting-compute@weddingvault-6b4ec.iam.gserviceaccount.com"]},{"role":"roles/firebaseappcheck.admin","members":["serviceAccount:firebase-adminsdk-fbsvc@weddingvault-6b4ec.iam.gserviceaccount.com"]},{"role":"roles/firebaseapphosting.computeRunner","members":["serviceAccount:firebase-app-hosting-compute@weddingvault-6b4ec.iam.gserviceaccount.com"]},{"role":"roles/firebaseauth.admin","members":["serviceAccount:firebase-adminsdk-fbsvc@weddingvault-6b4ec.iam.gserviceaccount.com"]},{"role":"roles/firebaserules.system","members":["serviceAccount:service-829680475008@firebase-rules.iam.gserviceaccount.com"]},{"role":"roles/firebasestorage.serviceAgent","members":["serviceAccount:service-829680475008@gcp-sa-firebasestorage.iam.gserviceaccount.com"]},{"role":"roles/firestore.serviceAgent","members":["serviceAccount:service-829680475008@gcp-sa-firestore.iam.gserviceaccount.com"]},{"role":"roles/iam.serviceAccountTokenCreator","members":["serviceAccount:firebase-adminsdk-fbsvc@weddingvault-6b4ec.iam.gserviceaccount.com"]},{"role":"roles/owner","members":["user:john@cephasinstitute.com"]},{"role":"roles/run.serviceAgent","members":["serviceAccount:service-829680475008@serverless-robot-prod.iam.gserviceaccount.com"]},{"role":"roles/storage.admin","members":["serviceAccount:firebase-adminsdk-fbsvc@weddingvault-6b4ec.iam.gserviceaccount.com"]},{"role":"roles/storage.objectViewer","members":["serviceAccount:firebase-app-hosting-compute@weddingvault-6b4ec.iam.gserviceaccount.com"]}]}
+[debug] [2025-12-04T17:57:20.339Z] Checked if tokens are valid: true, expires at: 1764874370578
+[debug] [2025-12-04T17:57:20.339Z] Checked if tokens are valid: true, expires at: 1764874370578
+[debug] [2025-12-04T17:57:20.340Z] >>> [apiv2][query] POST https://cloudresourcemanager.googleapis.com/v1/projects/weddingvault-6b4ec:setIamPolicy [none]
+[debug] [2025-12-04T17:57:20.340Z] >>> [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/weddingvault-6b4ec:setIamPolicy {"policy":{"version":1,"etag":"BwZFJAwPdyc=","bindings":[{"role":"roles/cloudbuild.builds.builder","members":["serviceAccount:829680475008@cloudbuild.gserviceaccount.com"]},{"role":"roles/cloudbuild.serviceAgent","members":["serviceAccount:service-829680475008@gcp-sa-cloudbuild.iam.gserviceaccount.com"]},{"role":"roles/cloudfunctions.serviceAgent","members":["serviceAccount:service-829680475008@gcf-admin-robot.iam.gserviceaccount.com"]},{"role":"roles/containerregistry.ServiceAgent","members":["serviceAccount:service-829680475008@containerregistry.iam.gserviceaccount.com"]},{"role":"roles/developerconnect.readTokenAccessor","members":["serviceAccount:firebase-app-hosting-compute@weddingvault-6b4ec.iam.gserviceaccount.com"]},{"role":"roles/firebase.managementServiceAgent","members":["serviceAccount:service-829680475008@gcp-sa-firebase.iam.gserviceaccount.com"]},{"role":"roles/firebase.sdkAdminServiceAgent","members":["serviceAccount:firebase-adminsdk-fbsvc@weddingvault-6b4ec.iam.gserviceaccount.com","serviceAccount:firebase-app-hosting-compute@weddingvault-6b4ec.iam.gserviceaccount.com"]},{"role":"roles/firebaseappcheck.admin","members":["serviceAccount:firebase-adminsdk-fbsvc@weddingvault-6b4ec.iam.gserviceaccount.com"]},{"role":"roles/firebaseapphosting.computeRunner","members":["serviceAccount:firebase-app-hosting-compute@weddingvault-6b4ec.iam.gserviceaccount.com"]},{"role":"roles/firebaseauth.admin","members":["serviceAccount:firebase-adminsdk-fbsvc@weddingvault-6b4ec.iam.gserviceaccount.com"]},{"role":"roles/firebaserules.system","members":["serviceAccount:service-829680475008@firebase-rules.iam.gserviceaccount.com"]},{"role":"roles/firebasestorage.serviceAgent","members":["serviceAccount:service-829680475008@gcp-sa-firebasestorage.iam.gserviceaccount.com"]},{"role":"roles/firestore.serviceAgent","members":["serviceAccount:service-829680475008@gcp-sa-firestore.iam.gserviceaccount.com"]},{"role":"roles/iam.serviceAccountTokenCreator","members":["serviceAccount:firebase-adminsdk-fbsvc@weddingvault-6b4ec.iam.gserviceaccount.com"]},{"role":"roles/owner","members":["user:john@cephasinstitute.com"]},{"role":"roles/run.serviceAgent","members":["serviceAccount:service-829680475008@serverless-robot-prod.iam.gserviceaccount.com"]},{"role":"roles/storage.admin","members":["serviceAccount:firebase-adminsdk-fbsvc@weddingvault-6b4ec.iam.gserviceaccount.com"]},{"role":"roles/storage.objectViewer","members":["serviceAccount:firebase-app-hosting-compute@weddingvault-6b4ec.iam.gserviceaccount.com"]}]},"updateMask":"bindings"}
+[debug] [2025-12-04T17:57:21.072Z] <<< [apiv2][status] POST https://cloudresourcemanager.googleapis.com/v1/projects/weddingvault-6b4ec:setIamPolicy 200
+[debug] [2025-12-04T17:57:21.073Z] <<< [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/weddingvault-6b4ec:setIamPolicy {"version":1,"etag":"BwZFJA95SGQ=","bindings":[{"role":"roles/cloudbuild.builds.builder","members":["serviceAccount:829680475008@cloudbuild.gserviceaccount.com"]},{"role":"roles/cloudbuild.serviceAgent","members":["serviceAccount:service-829680475008@gcp-sa-cloudbuild.iam.gserviceaccount.com"]},{"role":"roles/cloudfunctions.serviceAgent","members":["serviceAccount:service-829680475008@gcf-admin-robot.iam.gserviceaccount.com"]},{"role":"roles/containerregistry.ServiceAgent","members":["serviceAccount:service-829680475008@containerregistry.iam.gserviceaccount.com"]},{"role":"roles/developerconnect.readTokenAccessor","members":["serviceAccount:firebase-app-hosting-compute@weddingvault-6b4ec.iam.gserviceaccount.com"]},{"role":"roles/firebase.managementServiceAgent","members":["serviceAccount:service-829680475008@gcp-sa-firebase.iam.gserviceaccount.com"]},{"role":"roles/firebase.sdkAdminServiceAgent","members":["serviceAccount:firebase-adminsdk-fbsvc@weddingvault-6b4ec.iam.gserviceaccount.com","serviceAccount:firebase-app-hosting-compute@weddingvault-6b4ec.iam.gserviceaccount.com"]},{"role":"roles/firebaseappcheck.admin","members":["serviceAccount:firebase-adminsdk-fbsvc@weddingvault-6b4ec.iam.gserviceaccount.com"]},{"role":"roles/firebaseapphosting.computeRunner","members":["serviceAccount:firebase-app-hosting-compute@weddingvault-6b4ec.iam.gserviceaccount.com"]},{"role":"roles/firebaseauth.admin","members":["serviceAccount:firebase-adminsdk-fbsvc@weddingvault-6b4ec.iam.gserviceaccount.com"]},{"role":"roles/firebaserules.system","members":["serviceAccount:service-829680475008@firebase-rules.iam.gserviceaccount.com"]},{"role":"roles/firebasestorage.serviceAgent","members":["serviceAccount:service-829680475008@gcp-sa-firebasestorage.iam.gserviceaccount.com"]},{"role":"roles/firestore.serviceAgent","members":["serviceAccount:service-829680475008@gcp-sa-firestore.iam.gserviceaccount.com"]},{"role":"roles/iam.serviceAccountTokenCreator","members":["serviceAccount:firebase-adminsdk-fbsvc@weddingvault-6b4ec.iam.gserviceaccount.com"]},{"role":"roles/owner","members":["user:john@cephasinstitute.com"]},{"role":"roles/run.serviceAgent","members":["serviceAccount:service-829680475008@serverless-robot-prod.iam.gserviceaccount.com"]},{"role":"roles/storage.admin","members":["serviceAccount:firebase-adminsdk-fbsvc@weddingvault-6b4ec.iam.gserviceaccount.com"]},{"role":"roles/storage.objectViewer","members":["serviceAccount:firebase-app-hosting-compute@weddingvault-6b4ec.iam.gserviceaccount.com"]}]}
+[info] i  This command links your local project to Firebase App Hosting. You will be able to deploy your web app with `firebase deploy` after setup. 
+[debug] [2025-12-04T17:57:22.753Z] Checked if tokens are valid: true, expires at: 1764874370578
+[debug] [2025-12-04T17:57:22.753Z] Checked if tokens are valid: true, expires at: 1764874370578
+[debug] [2025-12-04T17:57:22.753Z] >>> [apiv2][query] GET https://firebaseapphosting.googleapis.com/v1beta/projects/weddingvault-6b4ec/locations/-/backends 
+[debug] [2025-12-04T17:57:23.222Z] <<< [apiv2][status] GET https://firebaseapphosting.googleapis.com/v1beta/projects/weddingvault-6b4ec/locations/-/backends 200
+[debug] [2025-12-04T17:57:23.222Z] <<< [apiv2][body] GET https://firebaseapphosting.googleapis.com/v1beta/projects/weddingvault-6b4ec/locations/-/backends {}
